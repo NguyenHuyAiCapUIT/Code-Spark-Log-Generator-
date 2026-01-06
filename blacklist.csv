@@ -1,0 +1,11 @@
+ip,risk_level,country
+192.168.1.5,High,VN
+10.0.1.10,Medium,US
+172.20.30.200,High,CN
+8.8.8.8,Low,US
+45.33.22.11,High,RU
+66.249.66.1,Medium,US
+91.198.174.192,High,NL
+104.16.132.229,High,US
+115.73.100.88,Medium,VN
+135.181.214.104,High,DE
